@@ -1,0 +1,7 @@
+build/
+build-test/
+.vs/
+*.user
+*.log
+snapshots/
+PbVintageLimiter.vst3.zip
